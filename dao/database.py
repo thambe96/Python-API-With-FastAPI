@@ -34,4 +34,5 @@ def get_db():
     try:
         yield db
     finally:
+        db.close()
         print("DB Opts Finalized")
