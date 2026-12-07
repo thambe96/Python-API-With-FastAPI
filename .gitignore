@@ -1,0 +1,15 @@
+# Virtual Environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env 
+
+# IDE settings
+.vscode/
+
+# OS files
+.DS_Store
